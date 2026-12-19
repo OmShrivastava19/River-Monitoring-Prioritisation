@@ -3,7 +3,7 @@
 Prioritising river water quality monitoring for recurrent exceedances and new threshold crossings
 
 Om Shrivastava and Bhupendra Panchal  
-Environmental Monitoring and Assessment • Correspondence shrivastava.24bsa10362@vitbhopal.ac.in
+Environmental Monitoring and Assessment • Correspondence bhupendrapanchal@vitbhopal.ac.in
 
 ## Reproduce the study
 
