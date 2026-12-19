@@ -1,0 +1,1 @@
+https://archive-api.open-meteo.com/v1/archive?latitude=22.183389&longitude=88.186222&start_date=2014-01-01&end_date=2026-03-31&daily=temperature_2m_mean,precipitation_sum&timezone=Asia%2FKolkata&models=era5

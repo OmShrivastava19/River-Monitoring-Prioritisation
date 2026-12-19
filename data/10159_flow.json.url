@@ -1,0 +1,1 @@
+https://flood-api.open-meteo.com/v1/flood?latitude=24.100623&longitude=88.243263&start_date=2014-01-01&end_date=2026-03-31&daily=river_discharge&cell_selection=nearest

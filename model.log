@@ -1,0 +1,33 @@
+codes 112
+censored type
+BOD    65
+DO      1
+dtype: int64
+        count      mean       std   min  25%  50%  75%   max
+type                                                        
+BOD   16826.0  2.340339  1.091151  0.40  1.5  2.2  2.9  18.4
+DO    16767.0  7.918333  1.412497  0.15  7.1  7.9  8.8  14.1
+(18537, 7) (15056, 7)
+months 11433 (10390, 14) year
+2014     53
+2015     53
+2016     55
+2017     79
+2018     93
+2019     87
+2020     94
+2021     94
+2022     94
+2023    109
+2024    110
+2025    112
+2026    109
+Name: station, dtype: int64
+       event       station
+        size   sum nunique
+period                    
+cal     1140   175     101
+test    1524   249     103
+train   5611  1777     106
+DO LOSO
+BOD LOSO
